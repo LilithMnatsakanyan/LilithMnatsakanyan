@@ -19,6 +19,7 @@ Data Scientist in Yerevan, Armenia. I build classification, regression and time-
 | [stanford-cars-classification](https://github.com/LilithMnatsakanyan/stanford-cars-classification) | CNN course project: EfficientNet-B3 vs ResNet-50 fine-tuned on 196 car models; ResNet-50 reaches 79.1% top-1 and 95.6% top-5 accuracy, with calibration analysis |
 | [imdb-sentiment-browser-extension](https://github.com/LilithMnatsakanyan/imdb-sentiment-browser-extension) | NLP course project: IMDB sentiment classifier (89.65% test accuracy) served by a Flask API and used from a Chrome extension |
 | [scentmind-multi-agent-perfume-recommender](https://github.com/LilithMnatsakanyan/scentmind-multi-agent-perfume-recommender) | Multi-agent perfume recommender: a rule-based expert agent, a k-NN agent and a local LLM agent (Ollama) behind a Flask app |
+| [MealPro](https://mealproam.lovable.app) (live app, code private) | Meal-planning web app in Armenian. Its AI assistant is four cooperating agents: an LLM preference parser, retrieval, a ranker and a rule-based expert system that checks the day's calorie budget |
 | [ml-mini-projects](https://github.com/LilithMnatsakanyan/ml-mini-projects) | CIFAR-10 transfer learning, house-price regression, Titanic survival |
 
 ## Other
