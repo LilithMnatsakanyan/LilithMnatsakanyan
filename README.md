@@ -2,6 +2,8 @@
 
 Data Scientist in Yerevan, Armenia. I build classification, regression and time-series models on tabular data, and I study deep learning: generative models, reinforcement learning and NLP.
 
+**Website:** [lilithmnatsakanyan.github.io](https://lilithmnatsakanyan.github.io), with my projects, experience and earlier design work.
+
 - **Education:** Bachelor's in Artificial Intelligence, National Polytechnic University of Armenia (2026). Thesis: [PulmoGen](https://github.com/LilithMnatsakanyan/pulmogen-synthetic-xrays-diploma), a conditional GAN that generates chest X-rays to train a lung-segmentation U-Net; trained only on synthetic images, the U-Net reaches 99.6% of the IoU of one trained on real X-rays. PyTorch, trained from scratch (graded 100/100). Master's in progress, thesis on retrieval-augmented generation (RAG).
 - **Earlier experience:** NLP at Melon AI and Smart Code, with the OpenAI API and classical text-processing methods.
 - **Currently:** AI/ML program at Picsart Academy (since 2025).
@@ -35,4 +37,4 @@ Python, SQL · pandas, NumPy, scikit-learn, XGBoost, LightGBM, CatBoost · PyTor
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/lilithmnatsakanian)
+[Website](https://lilithmnatsakanyan.github.io) · [LinkedIn](https://linkedin.com/in/lilithmnatsakanian)
